@@ -1,0 +1,15 @@
+# Ignorar la base de datos
+*.db
+
+# Ignorar todas las carpetas que contienen datos (actas, expedientes, etc.)
+actas_pdf_descargadas/
+actas_2022/
+actas_2025_20-30/
+expedientes_secretarias/
+Fase Dos/
+
+# Ignorar reportes generados (como los HTML)
+*.html
+
+# Ignorar archivos temporales de Python (como ya tenías)
+__pycache__/
